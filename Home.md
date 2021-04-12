@@ -7,16 +7,16 @@ Shell
 hsh [options] [name]
 
 ### **Description**
-La Shell es un interprete de lenguaje de comandos que ejecuta comandos leídos de la entrada estandar (del teclado) o de un archivo.
-
-### **Options**
-Nothing for this yet...
+La Shell es un interprete de lenguaje de comandos que ejecuta comandos leídos de la entrada estandar (del teclado) o de un archivo. It is a command interpreter, a computer program that provides an interface between the user and the operating system allowing access to its services. Una vez se le introduce un comando a la shell en el prompt, incialmente, es buscado en los comandos builtins, sino se encuentra procede a buscar en la variable de ambiente PATH, la cual, contiene todos los ejecutables del sistema. Una vez encontrado el ejecutable se revisan los argumentos del comando para su posterior ejecución. Si el comando que se introduce no es encontrado en los ejecutables, se imprime un error y el consecutivo que cuenta el número de comandos ingresados.
 
 ### **Arguments**
 La primera palabra que se introduzca en el prompt va a ser tenida en cuenta por la shell como el comando  e iniciará la busqueda primero en las funciones incorporadas o builtins y luego en los ejecutables que se encuentran en el PATH, si el comando es encontrado, la shell procede a interpretarlo, ya sea una sola palabra o que está acompañada de argumentos como flags o rutas según sea el caso.
 
+### **Invocation**
+La shell se puede usar tanto en modo interactivo, como en modo no interactivo. El modo interactivo, se refiere a que para utilizar la shell se tiene que ejecutar e introducir comandos a través del prompt para su posterior ejecucióm. El modo no interactivo en cambio, permite enviarle comandos a la shell a través de archvivos.
+
 ### **Signals**
-La shell tiene la capacidad de entender algunas señales que se le envían a través de la entrada estandar, y se utilizan normalmente para terminar la interacción. Ctrl + d se usa para cerrar la ejecución de la shell.
+La shell tiene la capacidad de entender algunas señales que se le envían a través de la entrada estandar, y se utilizan normalmente para terminar la interacción. Ctrl + d se usa para terminar la ejecución de la shell.
 
 ### **Prompting**
 Cuando la shell se ejecuta interactivamente, muestra el prompt inicial, lo que quiere decir que está lista para leer un comando, una vez se ejecuta, el prompt queda listo para el siguiente comando. Si el comando que se introduce no es encontrado en los ejecutables, se imprime un error y el consecutivo que cuenta el número de comandos ingresados.
