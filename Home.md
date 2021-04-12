@@ -3,7 +3,7 @@
 **## Name**
 Shell
 
-**## Sypnosis**
+## **Sypnosis**
 hsh [options] [name]
 
 **## Description**
