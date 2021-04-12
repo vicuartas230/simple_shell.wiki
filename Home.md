@@ -1,4 +1,4 @@
-**# hsh man page**
+# hsh man page
 
 **## Name**
 Shell
