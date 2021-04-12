@@ -6,7 +6,7 @@ Shell
 ### **Sypnosis**
 hsh [options] [name]
 
-Description**
+### **Description**
 La Shell es un interprete de lenguaje de comandos que ejecuta comandos leídos de la entrada estandar (del teclado) o de un archivo.
 
 ### **Options**
